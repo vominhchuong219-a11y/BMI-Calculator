@@ -1,0 +1,16 @@
+Full Name: Võ Minh Chương
+Age: 19
+Gender: Male
+Height: 170 cm
+Weight: 75 kg
+BMI: 25.95
+Status: Overweight
+-----------------------------------
+Full Name: Võ Minh Chương
+Age: 19
+Gender: Male
+Height: 170 cm
+Weight: 75 kg
+BMI: 25.95
+Status: Overweight
+-----------------------------------
